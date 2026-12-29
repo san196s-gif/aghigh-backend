@@ -1,0 +1,15 @@
+{
+  "manifestVersion": 1,
+  "generatedFor": "stage-2/hardened-release Part 3",
+  "note": "No per-SKU 3D mesh files were supplied. Every entry stays BLOCKED_MISSING_3D_MESH until a real GLB/USDZ file is added for that SKU. No mesh is fabricated or shared across SKUs.",
+  "products": [
+    { "productId": 55351, "code": "۱۳۰", "slug": "slim-fusion-bangle", "referenceWeightG": 6, "mesh": null, "meshFormat": null, "meshStatus": "BLOCKED_MISSING_3D_MESH", "variants": { "purity": [], "color": [], "finish": [], "gemstone": [] } },
+    { "productId": 56173, "code": "۶۶۲", "slug": "النگو-لیزری-دستبندی", "referenceWeightG": 13, "mesh": null, "meshFormat": null, "meshStatus": "BLOCKED_MISSING_3D_MESH", "variants": { "purity": [], "color": [], "finish": [], "gemstone": [] } },
+    { "productId": 56176, "code": "۶۴۹", "slug": "النگو-طلا-لیزری", "referenceWeightG": 11, "mesh": null, "meshFormat": null, "meshStatus": "BLOCKED_MISSING_3D_MESH", "variants": { "purity": [], "color": [], "finish": [], "gemstone": [] } },
+    { "productId": 56179, "code": "۱۲۵", "slug": "النگو-فیوژن-توری-طلا", "referenceWeightG": 7, "mesh": null, "meshFormat": null, "meshStatus": "BLOCKED_MISSING_3D_MESH", "variants": { "purity": [], "color": [], "finish": [], "gemstone": [] } },
+    { "productId": 56182, "code": "۵۵۴", "slug": "النگو-تک-پوش-برشی", "referenceWeightG": 12, "mesh": null, "meshFormat": null, "meshStatus": "BLOCKED_MISSING_3D_MESH", "variants": { "purity": [], "color": [], "finish": [], "gemstone": [] } },
+    { "productId": 56185, "code": "۱۲۴", "slug": "النگو-طلا", "referenceWeightG": 7, "mesh": null, "meshFormat": null, "meshStatus": "BLOCKED_MISSING_3D_MESH", "variants": { "purity": [], "color": [], "finish": [], "gemstone": [] } },
+    { "productId": 56189, "code": "۶۴۶", "slug": "النگو-تراش-دامله", "referenceWeightG": 5.5, "mesh": null, "meshFormat": null, "meshStatus": "BLOCKED_MISSING_3D_MESH", "variants": { "purity": [], "color": [], "finish": [], "gemstone": [] } },
+    { "productId": 56190, "code": "۶۸۷", "slug": "النگو-دامله-ترکیب-نقطه-ای-و-تراش", "referenceWeightG": 5, "mesh": null, "meshFormat": null, "meshStatus": "BLOCKED_MISSING_3D_MESH", "variants": { "purity": [], "color": [], "finish": [], "gemstone": [] } }
+  ]
+}

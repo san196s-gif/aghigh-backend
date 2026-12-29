@@ -1,0 +1,190 @@
+[
+  {
+    "id": 55351,
+    "key": "55351",
+    "slug": "slim-fusion-bangle",
+    "name": "النگو استخوانی باریک فیوژن",
+    "code": "۱۳۰",
+    "weightG": 6.0,
+    "collection": "aghigh-plus",
+    "priceIRT": 1200000,
+    "image": "Slim-Fusion-Bangle-aghighgold.webp",
+    "gallery": [
+      "Slim-Fusion-Bangle-aghighgold.webp",
+      "slim-fusion-bangle-gallery1.webp",
+      "slim-fusion-bangle-gallery2.webp",
+      "slim-fusion-bangle-gallery3.webp",
+      "slim-fusion-bangle-gallery4.webp"
+    ],
+    "short": "<p>عرض این النگو 6 میلی‌متر و تک رنگ می باشد.</p>",
+    "permalink": "/product/slim-fusion-bangle/",
+    "attrs": [
+      {
+        "id": 1,
+        "name": "رنگ",
+        "taxonomy": "pa_color",
+        "has_variations": false,
+        "terms": [
+          {
+            "id": 219,
+            "name": "شامپاینی",
+            "slug": "%d8%b4%d8%a7%d9%85%d9%be%d8%a7%db%8c%d9%86%db%8c"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "name": "انتخاب سایز",
+        "taxonomy": "pa_size",
+        "has_variations": true,
+        "terms": [
+          {
+            "id": 220,
+            "name": "زنانه ۱",
+            "slug": "size-1"
+          },
+          {
+            "id": 221,
+            "name": "زنانه ۲",
+            "slug": "size-2"
+          },
+          {
+            "id": 222,
+            "name": "زنانه ۳",
+            "slug": "size-3"
+          },
+          {
+            "id": 223,
+            "name": "زنانه ۴",
+            "slug": "size-4"
+          },
+          {
+            "id": 224,
+            "name": "زنانه ۵",
+            "slug": "size-5"
+          }
+        ]
+      }
+    ],
+    "purity": "۱۸ (۷۵۰ استاندارد)"
+  },
+  {
+    "id": 56173,
+    "key": "56173",
+    "slug": "النگو-لیزری-دستبندی",
+    "name": "النگو لیزری دستبندی",
+    "code": "۶۶۲",
+    "weightG": 13.0,
+    "collection": "aghigh-extra",
+    "priceIRT": 0,
+    "image": "Laser-cut-Bangle.webp",
+    "gallery": [
+      "Laser-cut-Bangle.webp"
+    ],
+    "short": "",
+    "permalink": "/product/النگو-لیزری-دستبندی/",
+    "attrs": []
+  },
+  {
+    "id": 56176,
+    "key": "56176",
+    "slug": "النگو-طلا-لیزری",
+    "name": "النگو طلا لیزری",
+    "code": "۶۴۹",
+    "weightG": 11.0,
+    "collection": "aghigh-extra",
+    "priceIRT": 0,
+    "image": "Laser-cut-gold-bangle.webp",
+    "gallery": [
+      "Laser-cut-gold-bangle.webp"
+    ],
+    "short": "",
+    "permalink": "/product/النگو-طلا-لیزری/",
+    "attrs": []
+  },
+  {
+    "id": 56179,
+    "key": "56179",
+    "slug": "النگو-فیوژن-توری-طلا",
+    "name": "النگو فیوژن توری طلا",
+    "code": "۱۲۵",
+    "weightG": 7.0,
+    "collection": "aghigh-plus",
+    "priceIRT": 0,
+    "image": "Gold-lace-fusion-bangle.webp",
+    "gallery": [
+      "Gold-lace-fusion-bangle.webp"
+    ],
+    "short": "",
+    "permalink": "/product/النگو-فیوژن-توری-طلا/",
+    "attrs": []
+  },
+  {
+    "id": 56182,
+    "key": "56182",
+    "slug": "النگو-تک-پوش-برشی",
+    "name": "النگو تک پوش برشی",
+    "code": "۵۵۴",
+    "weightG": 12.0,
+    "collection": "aghigh",
+    "priceIRT": 0,
+    "image": "Single-bangle-style-bracelet-with-cutwork.webp",
+    "gallery": [
+      "Single-bangle-style-bracelet-with-cutwork.webp"
+    ],
+    "short": "",
+    "permalink": "/product/النگو-تک-پوش-برشی/",
+    "attrs": []
+  },
+  {
+    "id": 56185,
+    "key": "56185",
+    "slug": "النگو-طلا",
+    "name": "النگو طلا",
+    "code": "۱۲۴",
+    "weightG": 7.0,
+    "collection": "aghigh-plus",
+    "priceIRT": 0,
+    "image": "Gold-Bangle.webp",
+    "gallery": [
+      "Gold-Bangle.webp"
+    ],
+    "short": "",
+    "permalink": "/product/النگو-طلا/",
+    "attrs": []
+  },
+  {
+    "id": 56189,
+    "key": "56189",
+    "slug": "النگو-تراش-دامله",
+    "name": "النگو تراش دامله",
+    "code": "۶۴۶",
+    "weightG": 5.5,
+    "collection": "aghigh",
+    "priceIRT": 0,
+    "image": "Domed-profile-cut-bangle.webp",
+    "gallery": [
+      "Domed-profile-cut-bangle.webp"
+    ],
+    "short": "",
+    "permalink": "/product/النگو-تراش-دامله/",
+    "attrs": []
+  },
+  {
+    "id": 56190,
+    "key": "56190",
+    "slug": "النگو-دامله-ترکیب-نقطه-ای-و-تراش",
+    "name": "النگو دامله ترکیب نقطه‌ای و تراش",
+    "code": "۶۸۷",
+    "weightG": 5.0,
+    "collection": "aghigh",
+    "priceIRT": 0,
+    "image": "Dotted-and-cut-combination-bangle.webp",
+    "gallery": [
+      "Dotted-and-cut-combination-bangle.webp"
+    ],
+    "short": "",
+    "permalink": "/product/النگو-دامله-ترکیب-نقطه-ای-و-تراش/",
+    "attrs": []
+  }
+]

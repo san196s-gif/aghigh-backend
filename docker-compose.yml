@@ -1,0 +1,50 @@
+# Production-shaped local stack. Not executed in this workspace run (no PostGIS image was started here).
+services:
+  postgres:
+    image: postgis/postgis:16-3.4
+    environment:
+      POSTGRES_DB: aghighgold
+      POSTGRES_USER: aghighgold
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-change-me-in-env}
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U aghighgold -d aghighgold"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "127.0.0.1:6379:6379"
+
+  api:
+    build: .
+    env_file:
+      - .env
+    environment:
+      DATABASE_URL: postgresql+psycopg://aghighgold:${POSTGRES_PASSWORD:-change-me-in-env}@postgres:5432/aghighgold
+    ports:
+      - "127.0.0.1:8000:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_started
+
+  worker:
+    build: .
+    command: ["sh", "-c", "while true; do python -m app.cli purge-vto; sleep 900; done"]
+    env_file:
+      - .env
+    environment:
+      DATABASE_URL: postgresql+psycopg://aghighgold:${POSTGRES_PASSWORD:-change-me-in-env}@postgres:5432/aghighgold
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+volumes:
+  pgdata:

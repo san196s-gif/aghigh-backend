@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>کنسول عملیات — طلای عقیق یزد</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/ops-static/ops.css" />
+  </head>
+  <body>
+    <div id="ops-app" data-ops-shell data-state="loading">
+      <section class="ops-login" data-login-view hidden>
+        <div class="ops-login__card ops-card">
+          <p class="ops-kicker">پنل عملیاتی</p>
+          <h1>ورود به کنسول عملیات</h1>
+          <p class="ops-muted">دسترسی بر اساس نقش؛ منوها بر اساس مجوز نقش شما نمایش داده می‌شود.</p>
+          <form data-login-form novalidate>
+            <label>ایمیل
+              <input type="email" name="email" autocomplete="username" required data-login-email />
+            </label>
+            <label>گذرواژه
+              <input type="password" name="password" autocomplete="current-password" required data-login-password />
+            </label>
+            <button type="submit" class="ops-btn ops-btn--primary" data-login-submit>ورود</button>
+            <p class="ops-error" data-login-error role="alert" hidden></p>
+          </form>
+        </div>
+      </section>
+
+      <section class="ops-shell" data-shell-view hidden>
+        <header class="ops-topbar">
+          <div class="ops-brand">
+            <strong>طلای عقیق یزد</strong>
+            <span class="ops-chip" data-role-title>—</span>
+            <span class="ops-chip ops-chip--muted" data-role-family>—</span>
+          </div>
+          <div class="ops-topbar__actions">
+            <button type="button" class="ops-btn" data-density-toggle aria-pressed="false">فشرده‌سازی جدول</button>
+            <button type="button" class="ops-btn" data-refresh>به‌روزرسانی</button>
+            <button type="button" class="ops-btn" data-logout>خروج</button>
+          </div>
+        </header>
+
+        <div class="ops-kpis" data-kpi-strip aria-label="شاخص‌های اصلی"></div>
+
+        <nav class="ops-nav" data-nav aria-label="بخش‌های مجاز"></nav>
+
+        <main class="ops-main">
+          <div class="ops-card" data-panel>
+            <div class="ops-panel-head">
+              <h2 data-panel-title>در حال بارگذاری…</h2>
+              <button type="button" class="ops-btn ops-btn--quiet" data-single-cta>بازخوانی</button>
+            </div>
+            <div data-panel-body><p class="ops-muted">داده‌ای انتخاب نشده است.</p></div>
+          </div>
+
+          <details class="ops-drawer" data-advanced-drawer>
+            <summary>فیلترهای پیشرفته و تنظیمات نمایش</summary>
+            <div class="ops-drawer__body">
+              <label>گروه‌بندی تحلیل فروش
+                <select data-group-by>
+                  <option value="sku">بر اساس کد محصول</option>
+                  <option value="province">بر اساس استان</option>
+                  <option value="city">بر اساس شهر</option>
+                </select>
+              </label>
+              <p class="ops-muted">خروجی‌های صادراتی و تنظیمات API در همین کشو قرار می‌گیرند تا نمای اصلی شلوغ نشود.</p>
+            </div>
+          </details>
+        </main>
+
+        <p class="ops-status" data-ops-status role="status" aria-live="polite"></p>
+      </section>
+    </div>
+    <script type="module" src="/ops-static/ops.js"></script>
+  </body>
+</html>
