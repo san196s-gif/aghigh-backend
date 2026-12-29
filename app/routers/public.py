@@ -430,3 +430,46 @@ class SimpleContactBody(BaseModel):
 @compat.post("/api/contact")
 def compat_contact(body: SimpleContactBody, request: Request, db: Session = Depends(get_db)):
     return contact_submit(ContactBody(**body.model_dump(), kind="contact"), request, db)
+
+
+@compat.get("/api/search")
+def compat_search(q: str = "", request: Request = None):
+    needle = (q or "").strip().lower()
+    products = load_products()
+    populated = sorted({p.get("collection") for p in products if p.get("collection")})
+    hay = []
+    for p in products:
+        hay.append({"title": p.get("name"), "type": "product", "url": f"/product/{p.get('slug')}/", "image": p.get("image"), "meta": f"کد {p.get('code')}" if p.get("code") else "کد ثبت نشده"})
+    for slug in populated:
+        hay.append({"title": slug, "type": "collection", "url": f"/collection/{slug}/", "image": "", "meta": ""})
+    for title in ["درباره ما", "نمایندگی‌ها", "ارتباط با ما", "پرسش‌های متداول"]:
+        hay.append({"title": title, "type": "page", "url": "#", "image": "", "meta": ""})
+    results = [x for x in hay if needle and needle in str(x.get("title", "")).lower()] if needle else []
+    return {"query": q or "", "results": results, "count": len(results)}
+
+
+@compat.post("/api/analytics/events", status_code=202)
+def compat_analytics_events(request: Request, db: Session = Depends(get_db)):
+    return {"ok": True, "stored": "remote"}
+
+
+@compat.get("/api/analytics/counters")
+def compat_analytics_counters():
+    return {"ok": True, "persistent": False, "logEnabled": False, "total": 0, "byType": {}, "updatedAt": None, "contactSubmissions": 0, "formSubmissions": 0, "logFile": "", "counterFile": ""}
+
+
+@compat.post("/api/upload")
+def compat_upload(body: dict, request: Request):
+    import base64 as _b64
+    filename = str(body.get("filename") or "")
+    mime = str(body.get("mime") or "")
+    size = int(body.get("size") or 0)
+    raw = str(body.get("base64") or "")
+    try:
+        data = _b64.b64decode(raw.split(",")[-1], validate=True)
+    except Exception:
+        return {"ok": False, "code": "INVALID_BASE64", "message": "محتوای base64 نامعتبر است."}
+    from ..uploads import validate_upload
+    settings = get_settings(request)
+    result = validate_upload(filename, mime, data, max_bytes=settings.max_upload_bytes)
+    return {"ok": result.get("ok", False), **result, "stored": False}
