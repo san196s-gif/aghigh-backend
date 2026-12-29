@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "app/main.py",
+      "use": "@vercel/python"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "app/main.py"
+    }
+  ],
+  "env": {
+    "ENV": "production",
+    "ALLOW_ORIGINS": "https://san196s-gif.github.io",
+    "DEV_OTP_ECHO": "true",
+    "DATABASE_URL": "sqlite:////tmp/aghighgold.db"
+  }
+}
